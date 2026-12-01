@@ -1,0 +1,37 @@
+[
+  {
+    "id": "q1",
+    "question": "What chunk size and overlap does Aurora Cloud use?",
+    "expectedAnswer": "900 tokens (~3,600 characters) with a 110-token overlap (12.2%).",
+    "expectedSection": "1. Ingestion & Chunking Policy",
+    "type": "factual"
+  },
+  {
+    "id": "q2",
+    "question": "What is the Pinecone index name, metric, and vector dimensionality?",
+    "expectedAnswer": "Index name mini-rag-index, cosine similarity metric, 768-dimensional vectors from text-embedding-004.",
+    "expectedSection": "2. Vector Storage & Embeddings",
+    "type": "factual"
+  },
+  {
+    "id": "q3",
+    "question": "Why does the pipeline use Jina Reranker after Pinecone?",
+    "expectedAnswer": "Bi-encoder cosine similarity can rank keyword-heavy chunks above truly relevant passages, so Jina Reranker scores query-passage pairs with a cross-encoder to select the top-4 chunks.",
+    "expectedSection": "3. Retrieval & Reranking Pipeline",
+    "type": "reasoning"
+  },
+  {
+    "id": "q4",
+    "question": "What temperature and citation rules are used for Gemini Flash?",
+    "expectedAnswer": "Temperature 0.2, instructed to cite every factual claim inline using [1], [2], etc., and refuse when evidence is insufficient.",
+    "expectedSection": "4. Grounded Generation & Citations",
+    "type": "factual"
+  },
+  {
+    "id": "q5",
+    "question": "What is the CEO's favorite programming language?",
+    "expectedAnswer": "No-answer / refusal: The provided documents do not contain enough information to answer that question.",
+    "expectedSection": "N/A (Out-of-context)",
+    "type": "no-answer"
+  }
+]
