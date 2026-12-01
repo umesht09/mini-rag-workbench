@@ -122,4 +122,4 @@ The gold set lives in [`eval/gold-set.json`](eval/gold-set.json) against [`eval/
 
 ## Resume
 
-- **Resume Link:** [Add Your Resume URL Here](https://example.com/your-resume.pdf)
+- **Resume Link:** [view resume](https://drive.google.com/file/d/1vGENgbxhnVWQBa0Ntits0eLQdGfLBIg0/view?usp=drivesdk)
